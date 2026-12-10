@@ -3,7 +3,7 @@
 class Book:
     def __init__(self, title, page_count):
         self.title = title
-        
+
         if isinstance(page_count, int):
             self.page_count = page_count
         else:
